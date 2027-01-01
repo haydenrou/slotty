@@ -6,6 +6,8 @@ Slotty provides a way of determining available slots within a time frame. An exa
 
 ## Installation
 
+Slotty requires Ruby 3.2 or later.
+
 Add this line to your application's Gemfile:
 
 ```ruby
